@@ -8,6 +8,6 @@ number = int(textinput, 2)
 
 
 
-number2 = number / 2**256
+number2 = number / 16
 
 print(number2)
