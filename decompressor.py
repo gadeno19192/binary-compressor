@@ -1,19 +1,16 @@
 
 
-inputofcompressed = input("put compressed string here")
+number0 = 2**11111
+
+compressed = int(input("put compressed number here: "), 2)
 
 
 
 
-if "." in inputofcompressed:
-    variable1 = float(inputofcompressed) * 16
-    variable3 = int(variable1)
-    variable5 = bin(variable3)
-    print(variable5)
-else:
-    variable2 = int(inputofcompressed) * 16
-    variable4 = bin(variable2)
-    print(variable4)
+uncompressed = compressed + number0
 
 
 
+uncompressed2 = bin(uncompressed)
+
+print(uncompressed2)
